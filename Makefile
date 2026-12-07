@@ -19,6 +19,9 @@ report/count_report.html: results/figure/isles.png results/figure/abyss.png resu
 
 # Remove generated files
 clean:
+
+clean:
 	rm -f results/isles.dat results/abyss.dat results/last.dat results/sierra.dat
 	rm -f results/figure/isles.png results/figure/abyss.png results/figure/last.png results/figure/sierra.png
 	rm -f report/count_report.html
+	rm -rf report/count_report_files/
